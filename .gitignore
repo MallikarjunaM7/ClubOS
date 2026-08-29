@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+
+# Flutter
+clubos_flutter/.dart_tool/
+clubos_flutter/build/
+clubos_flutter/.flutter-plugins
+clubos_flutter/.flutter-plugins-dependencies
+clubos_flutter/.packages
+
+# IDE
+.idea/
+.vscode/
